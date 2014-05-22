@@ -32,7 +32,9 @@ You may see this Ex:
 ```Washington city County Subdivision: 2010,
 Washington city	County Subdivision: 2000```
 
-This is because Geographies may change from year to year. Though it doesn't happen often, GeoIDs may change or a tract may split. For example: In the year 2000, Tract 101 may exist. In 2010 Tract 101 may have split and become Tract 101.01 & Tract 101.02. Profiles currently requires a GeoRecord for each year in which this Geography may exist.
+This is because Geographies may change from year to year. Though it doesn't happen often, GeoIDs may change or a tract may split. For example: In the year 2000, Tract 101 may exist. In 2010 Tract 101 may have split and become Tract 101.01 & Tract 101.02. 
+
+Profiles currently requires a GeoRecord for each year in which this Geography may exist.
 
 ## Uploading Shapefiles
 Shapefiles are used in Profiles in various ways. All maps display Shapefile Features that are linked by the GeoId in a GeoRecord. Geo-spatial Queries are used to determine what geographies contain other geographies. Ex: What neighborhoods are in Allegheny County? Any Neighborhood polygons that lay inside the Allegheny Polygon will be returned as results.
