@@ -40,6 +40,7 @@ Profiles currently requires a GeoRecord for each year in which this Geography ma
 Shapefiles are used in Profiles in various ways. All maps display Shapefile Features that are linked by the GeoId in a GeoRecord. Geo-spatial Queries are used to determine what geographies contain other geographies. Ex: What neighborhoods are in Allegheny County? Any Neighborhood polygons that lay inside the Allegheny Polygon will be returned as results.
 
 ### Format
-* Shapefiles must be uploaded in zip format with all necessary components.(.shp, .dbf, etc...) TODO: What is the actual list?
+* Shapefiles must be uploaded in zip format with all necessary components.(.shp, .prj, .dbf, etc...) The components are the files that usually get generated when using a program like ArcMap.
+
 * Shapefiles must be projected as WGS84. If for some reason shapes arent linking or showing up on the map, make sure your projection is correct. Profiles will try to prevent a user from uploading non WGS84 shapefiles but as of now, there is no guarantee that it will catch the mistake.
 * After a Shapefile is uploaded, select the Shapefile from the dropdown in the GeoLevel Edit screen and click Save.
