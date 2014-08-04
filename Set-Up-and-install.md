@@ -1,8 +1,7 @@
 ####GitHub Repos    
-There are two main repositories to find Community-Profiles related files.
+The new version of RI Community-Profiles is:
 
 * ProvidencePlan/Profiles 
-* ProvidencePlan/ProfilesAPI-Go
 
 ####Installation
 
