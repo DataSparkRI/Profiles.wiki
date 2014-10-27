@@ -20,7 +20,7 @@ make this call
 http://api.census.gov/data/2010/sf1?get=P0010001&for=county+subdivision:003&in=state:02+county:29
 return val
 
-About the Quick Stats API http://quickstats.nass.usda.gov/api
+## About the Quick Stats API http://quickstats.nass.usda.gov/api
 
 The QuickStats API has three resources, but we only used one.
 - GET  /api/api_GET: accepts a combination of "WHAT" and/or "WHERE and/or "WHEN" parameters and return maximum of 50K records 
@@ -41,7 +41,7 @@ Example: http://quickstats.nass.usda.gov/api/api_GET/?key=api_key&source_desc=CE
 "freq_desc":"ANNUAL",
 "reference_period_desc":"YEAR"}
 
-About the Bureau of Labor Statistics API http://www.bls.gov/developers/
+## About the Bureau of Labor Statistics API http://www.bls.gov/developers/
 The BLS Public Data API is currently available in two versions. We only use V2 to access data. Seriesid will be used as formula.
 
 
