@@ -23,11 +23,11 @@ return val
 ## About the Quick Stats API http://quickstats.nass.usda.gov/api
 
 The QuickStats API has three resources, but we only used one.
-- GET  /api/api_GET: accepts a combination of "WHAT" and/or "WHERE and/or "WHEN" parameters and return maximum of 50K records 
+GET  /api/api_GET: accepts a combination of "WHAT" and/or "WHERE and/or "WHEN" parameters and return maximum of 50K records 
 http://quickstats.nass.usda.gov/api/api_GET/?key=api key&{parameter ... parameter}&format={json | csv | xml}&callback={function name} 
-    --Note: callback parameter needs only for using JSONP 
+    -Note: callback parameter needs only for using JSONP 
 Example: http://quickstats.nass.usda.gov/api/api_GET/?key=api_key&source_desc=CENSUS&sector_desc=DEMOGRAPHICS&group_desc=OPERATORS&commodity_desc=OPERATORS&statisticcat_desc=OPERATORS&short_desc=OPERATORS,%20(ALL)%20-%20NUMBER%20OF%20OPERATORS&domain_desc=TOTAL&agg_level_desc=STATE&state_fips_code=44&year=2012&freq_desc=ANNUAL&reference_period_desc=YEAR
-    --Note: agg_level_desc=STATE&state_fips_code=44&year=2012 can be find from shape file, other will comes from formula. Your formula may looks like:
+    -Note: agg_level_desc=STATE&state_fips_code=44&year=2012 can be find from shape file, other will comes from formula. Your formula may looks like:
 {"source_desc":"CENSUS",
 "sector_desc":"DEMOGRAPHICS",
 "group_desc":"OPERATORS",
