@@ -17,7 +17,7 @@ The new version of RI Community-Profiles is:
  * ```pip install -r requirements.txt```
 
 5. Copy and rename “local_settings.example.py” to “local_settings.py”
- * ```mv local_settings.example.py local_settings.py```
+ * ```cp local_settings.example.py local_settings.py```
 
 6. To use the Census API get a an API key
  * See http://www.census.gov/developers/tos/key_request.html
