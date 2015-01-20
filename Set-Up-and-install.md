@@ -13,7 +13,7 @@ The new version of RI Community-Profiles is:
  * ```source ENV/bin/activate```
 
 3. Install requirements
- * ```cd communityprofiles/```
+ * ```cd Profiles/communityprofiles/```
  * ```pip install -r requirements.txt```
 
 5. Copy and rename “local_settings.example.py” to “local_settings.py”
