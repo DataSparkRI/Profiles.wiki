@@ -28,19 +28,24 @@ The new version of RI Community-Profiles is:
  * http://redis.io/topics/quickstart 
  * http://vvv.tobiassjosten.net/linux/installing-redis-on-ubuntu-with-apt/
 
-8. You will need PostgreSQL & PostGIS2.0 or later for both
- * http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS20Ubuntu1204
+8. Install and Setup PostgreSQL Database
+ * https://help.ubuntu.com/lts/serverguide/postgresql.html
+ * ```sudo -u postgres createuser -S -D -R -P -E profiles```
+ * ```sudo -u postgres createdb -O profiles profiles -E utf-8```
 
-9. Run the script ```bootstrap_app.sh```. It takes a DB name as a param
+9. Install PostGIS2.0 or later
+ * http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21Ubuntu1404pkg 
+
+10. Run the script ```bootstrap_app.sh```. It takes a DB name as a param
  * Update "local_settings.py” with db name.
  * Run ```./bootstrap_app.sh <DBname>``` from command line.
 
-10. Load geographies
+11. Load geographies
  * You can find sample data in ```/census/tools/sample_data/```
  * Ex. ```./manage.py load_geographies census/tools/sample_data/pageo2010.sample.sf1 2010```
  * For help run ```./manage.py load_geographies --help```
  * Geographies are created based on what is defined in local_settings SUM_LEVS
 
-11. Run the Profiles api binary from the bin dir
+12. Run the Profiles api binary from the bin dir
 * configure the profiles api settings file to use your database and redis connection
 *./profiles_api settings.example.json :8080
