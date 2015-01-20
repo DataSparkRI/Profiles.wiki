@@ -30,8 +30,8 @@ The new version of RI Community-Profiles is:
 
 8. Install and Setup PostgreSQL Database
  * https://help.ubuntu.com/lts/serverguide/postgresql.html
- * ```sudo -u postgres createuser -S -D -R -P -E profiles```
- * ```sudo -u postgres createdb -O profiles profiles -E utf-8```
+ * ```sudo -u postgres createuser -S -D -R -P -E communityprofiles```
+ * ```sudo -u postgres createdb -O profiles communityprofiles -E utf-8```
 
 9. Install PostGIS2.0 or later
  * http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21Ubuntu1404pkg 
