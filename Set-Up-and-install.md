@@ -43,7 +43,7 @@ Copy and rename “local_settings.example.py” to “local_settings.py”
  * ```cp local_settings.example.py local_settings.py```
 
 Add Census API Key to Local Settings
- * See http://www.census.gov/developers/tos/key_request.html
+ * See http://api.census.gov/data/key_signup.html
  * Update key info in “local_settings.py”.
  * Ex. ```CENSUS_API_KEY = 'key'```
 
