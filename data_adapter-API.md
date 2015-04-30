@@ -40,6 +40,7 @@ http://quickstats.nass.usda.gov/api/api_GET/?key=api key&{parameter ... paramete
 "year":"2012",
 "freq_desc":"ANNUAL",
 "reference_period_desc":"YEAR"}
+PS. If you have "&" symbol, please use %26 
 
 ## About the Bureau of Labor Statistics API http://www.bls.gov/developers/
 The BLS Public Data API is currently available in two versions. We only use V2 to access data. Seriesid will be used as formula.
