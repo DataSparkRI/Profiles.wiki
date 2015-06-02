@@ -9,9 +9,9 @@
 
 ###Rename your local settings
 
-`$ mv Profiles/communityprofiles/local_settings.vagrant.py Profiles/communityprofiles/local_settings.py`
+`$ cp Profiles/communityprofiles/local_settings.vagrant.py Profiles/communityprofiles/local_settings.py`
 
-`$ mv Profiles/bin/settings.vagrant.json Profiles/bin/settings.json`
+`$ cp Profiles/bin/settings.vagrant.json Profiles/bin/settings.json`
 
 `$ cd Profiles/communityprofiles`
 
