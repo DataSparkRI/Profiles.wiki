@@ -1,19 +1,19 @@
 ### Create your working folder
-`mkdir communityprofiles`
+`$ mkdir communityprofiles`
 
-`cd communityprofiles`
+`$ cd communityprofiles`
 
 ###Clone the project
 
-`git clone git@github.com:ProvidencePlan/Profiles.git`
+`$ git clone git@github.com:ProvidencePlan/Profiles.git`
 
 ###Rename your local settings
 
-`mv Profiles/communityprofiles/local_settings.vagrant.py Profiles/communityprofiles/local_settings.py`
+`$ mv Profiles/communityprofiles/local_settings.vagrant.py Profiles/communityprofiles/local_settings.py`
 
-`mv Profiles/bin/settings.vagrant.json Profiles/bin/settings.json`
+`$ mv Profiles/bin/settings.vagrant.json Profiles/bin/settings.json`
 
-`cd Profiles/communityprofiles`
+`$ cd Profiles/communityprofiles`
 
 ###Installing Virtualbox:
 
@@ -28,9 +28,9 @@ Install the dkms package to ensure that the VirtualBox host kernel modules (vbox
 
 
 ###Start Vagrant Development environments
-`vagrant up`
+`$ vagrant up`
 
-`vagrant ssh`
+`$ vagrant ssh`
 
 
 ###Run django in Vagrant Development environments
