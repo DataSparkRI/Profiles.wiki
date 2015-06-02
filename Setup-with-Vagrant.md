@@ -7,6 +7,12 @@
 
 `git clone git@github.com:ProvidencePlan/Profiles.git`
 
+###Rename your local settings
+
+`mv Profiles/communityprofiles/local_settings.vagrant.py Profiles/communityprofiles/local_settings.py`
+
+`mv Profiles/bin/settings.vagrant.json Profiles/bin/settings.json`
+
 `cd Profiles/communityprofiles`
 
 ###Installing Virtualbox:
